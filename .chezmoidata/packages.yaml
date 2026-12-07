@@ -6,6 +6,7 @@ packages:
       - calibre
       - gnucash
       - mpv
+      - kdenlive
       # Font for Emacs
       - jetbrains-mono-fonts
       # cliamp decodes streams and converts downloads to mp3 through it.

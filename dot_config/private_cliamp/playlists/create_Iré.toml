@@ -1,4 +1,57 @@
 [[track]]
-path = "/media/data/music/Wampi/Wampi - Desigual (Video Oficial) ｜ Necesitas ser feliz [MwFQRMHh4Bw].mp3"
-title = "Desigual (Video Oficial) ｜ Necesitas ser feliz [MwFQRMHh4Bw]"
+path = "/media/data/music/inbox/Dany Ome & Kevincito El 13  - Wisin ft Dany Ome & Kevincito El 13 - Extrañarte Más  (Video Oficial).mp3"
+title = "Wisin ft Dany Ome & Kevincito El 13 - Extrañarte Más  (Video Oficial)"
+artist = "Dany Ome & Kevincito El 13"
+duration_secs = 183
+
+[[track]]
+path = "/media/data/music/Wampi/2025 - El Rey de la Habana/Rica y To'.mp3"
+title = "Rica y To'"
 artist = "Wampi"
+album = "El Rey de la Habana"
+year = 1970
+track_number = 5
+duration_secs = 176
+album_art_url = "file:///home/yaidel/.local/share/cliamp/album-art/a0e6bec0e8c204f553e140c93c6907b72d4bcff1809f961e4d73af439b596769.jpg"
+
+[[track]]
+path = "/media/data/music/Wampi/2026 - Necesitas ser feliz/Necesitas ser Feliz - Wampi, Kiki Nexxus.mp3"
+title = "Necesitas ser Feliz"
+artist = "Wampi, Kiki Nexxus"
+album = "Necesitas ser Feliz"
+year = 2026
+track_number = 1
+duration_secs = 253
+
+[[track]]
+path = "/media/data/music/Wampi/2026 - Necesitas ser feliz/DESIGUAL - Wampi.mp3"
+title = "DESIGUAL"
+artist = "Wampi"
+album = "Necesitas ser Feliz"
+year = 2026
+track_number = 3
+
+[[track]]
+path = "/media/data/music/inbox/Ja Rulay - JA RULAY - Chivao (Prod. by Daro x Dave Produce) [Video by NAN].mp3"
+title = "JA RULAY - Chivao (Prod. by Daro x Dave Produce) [Video by NAN]"
+artist = "Ja Rulay"
+
+[[track]]
+path = "/media/data/music/inbox/Planet Records Cuba ⧸ Miami - JA RULAY - Tiki Taka (Prod. by Dave Produce) [Official Video by Freddy Loons] #DejaVuEP #Repaton.mp3"
+title = "JA RULAY - Tiki Taka (Prod. by Dave Produce) [Official Video by Freddy Loons] #DejaVuEP #Repaton"
+artist = "Planet Records Cuba ⧸ Miami"
+
+[[track]]
+path = "/media/data/music/David Blanco/[2010] - David Blanco - La Evolución/02 - La Evolución.mp3"
+title = "La Evolución"
+artist = "David Blanco"
+album = "La Evolución"
+track_number = 1
+
+[[track]]
+path = "/media/data/music/Los 4/2016 - Así Somos/Así Somos.mp3"
+title = "Así Somos"
+artist = "Los 4"
+album = "Así somos"
+year = 2016
+track_number = 3

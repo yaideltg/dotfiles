@@ -16,3 +16,8 @@ CLAUDE.md
 
 # Emacs lock files
 **/.#*
+
+# The skill lives on the data partition, which only the personal machine has
+{{ if not .personal }}
+.claude/skills/write-investing
+{{ end }}

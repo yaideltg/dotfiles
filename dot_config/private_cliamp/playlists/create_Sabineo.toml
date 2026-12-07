@@ -55,3 +55,87 @@ artist = "Leiva"
 album = "Cuando Te Muerdes el Labio"
 year = 2021
 track_number = 5
+
+[[track]]
+path = "/media/data/music/Joaquín Sabina/Joaquín Sabina - Contra Todo Pronóstico (Lyric Video) [9WKP6LFzJ3M].mp3"
+title = "Contra Todo Pronóstico"
+artist = "Joaquín Sabina"
+year = 2023
+duration_secs = 252
+
+[[track]]
+path = "/media/data/music/Joaquín Sabina/[1980] - Malas Compañias/Pasandolo_Bien.mp3"
+title = "Pasandolo Bien"
+artist = "Joaquín Sabina"
+album = "Malas Compañias"
+genre = "Genre:"
+track_number = 10
+
+[[track]]
+path = "/media/data/music/Joaquín Sabina/[1980] - Malas Compañias/Calle_Melancol_a.mp3"
+title = "Calle Melancolía"
+artist = "Joaquín Sabina"
+album = "Malas Compañias"
+genre = "Genre:"
+track_number = 1
+
+[[track]]
+path = "/media/data/music/Joaquín Sabina/[1980] - Malas Compañias/Pongamos_Que_Hablo_De_Madrid.mp3"
+title = "Pongamos Que Hablo De Madrid"
+artist = "Joaquín Sabina"
+album = "Malas Compañias"
+genre = "Genre:"
+track_number = 6
+
+[[track]]
+path = "/media/data/music/Joaquín Sabina/[1985] - Juez y parte/Cuando_Era_M_s_Joven.mp3"
+title = "Cuando Era Más Joven"
+artist = "Joaquín Sabina"
+album = "Juez Y Parte"
+genre = "Genre:"
+year = 1985
+track_number = 2
+duration_secs = 271
+album_art_url = "file:///home/yaidel/.local/share/cliamp/album-art/5d6205fb93001edf9e462c7ca5cfdd7c97366aede29760b9f3264fc79372343f.jpg"
+
+[[track]]
+path = "/media/data/music/Joaquín Sabina/[1985] - Juez y parte/Princesa.mp3"
+title = "Princesa"
+artist = "Joaquín Sabina"
+album = "Juez Y Parte"
+genre = "Genre:"
+year = 1985
+track_number = 9
+duration_secs = 244
+album_art_url = "file:///home/yaidel/.local/share/cliamp/album-art/5d6205fb93001edf9e462c7ca5cfdd7c97366aede29760b9f3264fc79372343f.jpg"
+
+[[track]]
+path = "/media/data/music/Fito y Fitipaldis/[2014] - Huyendo conmigo de m_/Entre_la_espada_y_la_pared.mp3"
+title = "Entre la espada y la pared"
+artist = "Fito y Fitipaldis"
+album = "Huyendo conmigo de mí"
+genre = "Genre:"
+year = 2014
+track_number = 1
+duration_secs = 292
+
+[[track]]
+path = "/media/data/music/Joaquín Sabina/[1990] - Mentiras Piadosas/Mentiras_Piadosas.mp3"
+title = "Mentiras Piadosas"
+artist = "Joaquín Sabina"
+album = "Mentiras Piadosas"
+genre = "Genre:"
+track_number = 5
+duration_secs = 215
+album_art_url = "file:///home/yaidel/.local/share/cliamp/album-art/ae784376767d9c82ad372120426fc02e507b2d4a9d657f66c62ece776fede6b2.jpg"
+
+[[track]]
+path = "/media/data/music/Joaquín Sabina/[2022] - Sintiéndolo Mucho/A_la_Orilla_de_la_Chimenea.mp3"
+title = "A la Orilla de la Chimenea"
+artist = "Joaquín Sabina"
+album = "Sintiéndolo Mucho"
+genre = "Genre:"
+year = 2022
+track_number = 23
+duration_secs = 244
+album_art_url = "file:///home/yaidel/.local/share/cliamp/album-art/055bbc303f8515e22694b51ec4f1a3b142d8607f6c0597580ec619289ef95250.jpg"

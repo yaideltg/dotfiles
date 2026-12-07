@@ -1,0 +1,24 @@
+[[track]]
+path = "/media/data/music/Los 4/2020 - El Grande/Ese Es Mi Problema.mp3"
+title = "Ese Es Mi Problema"
+artist = "Los 4"
+album = "El Grande"
+year = 2020
+track_number = 2
+duration_secs = 211
+album_art_url = "file:///home/yaidel/.local/share/cliamp/album-art/93ca2951d7eab8495b5d02567a4bfcafe1775e7f6a42aba5b054c56d8b6239b9.jpg"
+
+[[track]]
+path = "/media/data/music/David Blanco/[2010] - David Blanco - La Evolución/02 - La Evolución.mp3"
+title = "La Evolución"
+artist = "David Blanco"
+album = "La Evolución"
+track_number = 1
+
+[[track]]
+path = "/media/data/music/Los 4/2016 - Así Somos/Así Somos.mp3"
+title = "Así Somos"
+artist = "Los 4"
+album = "Así somos"
+year = 2016
+track_number = 3

@@ -1,0 +1,27 @@
+[[track]]
+path = "/media/data/music/Now Thats What I Call 20th Century (2016)/09 - Survivor - Eye Of The Tiger.mp3"
+title = "Survivor - Eye Of The Tiger"
+artist = "Various"
+album = "Best 20th Century"
+year = 2016
+track_number = 9
+duration_secs = 227
+
+[[track]]
+path = "/media/data/music/X Alfonso/HABANA BLUE/5- Arenas de Soledad.mp3"
+title = "Track 5"
+artist = "X Alfonso"
+album = "Habana Blues"
+genre = "genre"
+track_number = 5
+duration_secs = 196
+
+[[track]]
+path = "/media/data/music/Guns n' roses/Greatest Hits/Knockin__On_Heaven_s_Door.mp3"
+title = "Knockin' On Heaven's Door"
+artist = "Guns N' Roses"
+album = "Greatest Hits"
+genre = "Genre:"
+year = 2020
+track_number = 6
+duration_secs = 336

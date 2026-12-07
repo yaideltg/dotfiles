@@ -1,0 +1,44 @@
+[[track]]
+path = "/media/data/music/inbox/Rubén Blades - Pedro Navaja.mp3"
+title = "Pedro Navaja"
+artist = "Rubén Blades"
+duration_secs = 442
+
+[[track]]
+path = "/media/data/music/inbox/Celia Cruz - Celia Cruz - Por si acaso no regreso (Official Lyric Video).mp3"
+title = "Celia Cruz - Por si acaso no regreso (Official Lyric Video)"
+artist = "Celia Cruz"
+duration_secs = 346
+
+[[track]]
+path = "/media/data/music/This Is Orishas/Cuba_Isla_Bella__feat__Gente_de_Zona__Leoni_Torres__Isaac_Delgado__Buena_Fe__Descemer_Bueno__Laritza_Bacallao__Waldo_Mendoza___Pedrito_Martinez_.mp3"
+title = "Cuba Isla Bella (feat. Gente de Zona, Leoni Torres, Isaac Delgado, Buena Fe, Descemer Bueno, Laritza Bacallao, Waldo Mendoza & Pedrito Martinez)"
+artist = "Orishas"
+album = "Tracks"
+genre = "Genre:"
+year = 2016
+track_number = 1
+
+[[track]]
+path = "/media/data/music/Residente/2024 - Las letras ya no importan/Residente, Al2 El Aldeano - En Talla.mp3"
+title = "En Talla"
+artist = "Residente"
+album = "Las letras ya no importan"
+year = 2024
+track_number = 10
+
+[[track]]
+path = "/media/data/music/Residente/2024 - Las letras ya no importan/Residente - This is Not America.mp3"
+title = "This is Not America"
+artist = "Residente"
+album = "Las letras ya no importan"
+year = 2024
+track_number = 9
+
+[[track]]
+path = "/media/data/music/Polo Montañez/2004 - Memoria/Polo Montañez - Desde Abajo.mp3"
+title = "Desde Abajo"
+artist = "Polo Montañez"
+album = "Memoria"
+year = 2004
+duration_secs = 243
