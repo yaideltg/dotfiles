@@ -21,3 +21,10 @@ CLAUDE.md
 {{ if not .personal }}
 .claude/skills/write-investing
 {{ end }}
+
+# Guix channels and helper scripts are only useful where Guix is installed
+{{ if not .install_guix }}
+.config/guix
+.local/bin/guix-purge.sh
+.local/bin/guix-style.sh
+{{ end }}

@@ -8,5 +8,5 @@ claude:
     attribution:
       commit: ""
       pr: ""
-    model: sonnet
+    model: opus
     theme: dark

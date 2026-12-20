@@ -2,7 +2,7 @@
   "policies": {
     "SearchEngines": { "Default": "DuckDuckGo" },
     "Preferences": {
-      "browser.newtabpage.pinned": { "Value": "[{\"url\":\"https://mail.proton.me\",\"label\":\"ProtonMail\",\"baseDomain\":\"mail.proton.me\"},{\"url\":\"https://app.tuta.com/login\",\"label\":\"TutaNota\",\"baseDomain\":\"app.tuta.com\"},{\"url\":\"https://github.com/yaideltg\",\"label\":\"GitHub\",\"baseDomain\":\"github.com\"},{\"url\":\"https://www.youtube.com/\",\"label\":\"YouTube\",\"baseDomain\":\"youtube.com\"},{\"url\":\"https://app.fizzy.do/\",\"label\":\"Fizzy\",\"baseDomain\":\"app.fizzy.do\"},{\"url\":\"https://notebook.google.com\",\"label\":\"NotebookLM\",\"baseDomain\":\"notebook.google.com\"},{\"url\":\"https://claude.ai/\",\"label\":\"Claude\"}]", "Status": "default" },
+      "browser.newtabpage.pinned": { "Value": "[{\"url\":\"https://mail.proton.me\",\"label\":\"ProtonMail\",\"baseDomain\":\"mail.proton.me\"},{\"url\":\"https://app.tuta.com/login\",\"label\":\"TutaNota\",\"baseDomain\":\"app.tuta.com\"},{\"url\":\"https://github.com/yaideltg\",\"label\":\"GitHub\",\"baseDomain\":\"github.com\"},{\"url\":\"https://www.youtube.com/\",\"label\":\"YouTube\",\"baseDomain\":\"youtube.com\"},{\"url\":\"https://app.fizzy.do/\",\"label\":\"Fizzy\",\"baseDomain\":\"app.fizzy.do\"},{\"url\":\"https://notebook.google.com\",\"label\":\"NotebookLM\",\"baseDomain\":\"notebook.google.com\"},{\"url\":\"https://claude.ai/\",\"label\":\"Claude\",\"baseDomain\":\"claude.ai\"},{\"url\":\"https://app.notion.com\",\"label\":\"Notion\"}]", "Status": "default" },
       "browser.newtabpage.blocked": { "Value": "{\"eV8/WsSLxHadrTL1gAxhug==\":1,\"QSdQrU6w/DXzjR/8lOKeoQ==\":1,\"gLv0ja2RYVgxKdp0I5qwvA==\":1}", "Status": "default" }
     },
     "SanitizeOnShutdown": {
@@ -34,10 +34,6 @@
       "uBlock0@raymondhill.net": {
         "installation_mode": "normal_installed",
         "install_url": "https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi"
-      },
-      "jsr@javascriptrestrictor": {
-        "installation_mode": "normal_installed",
-        "install_url": "https://addons.mozilla.org/firefox/downloads/latest/jshelter/latest.xpi"
       },
       "{446900e4-71c2-419f-a6a7-df9c091e268b}": {
         "installation_mode": "normal_installed",
